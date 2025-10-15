@@ -1,0 +1,87 @@
+/* Reset some defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body layout */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Game container */
+.game-container {
+  text-align: center;
+  background: white;
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styling */
+h1 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+/* Score display */
+.score-board {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Game board layout */
+.game-board {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Mole buttons */
+.mole {
+  width: 80px;
+  height: 80px;
+  background-color: #795548;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+/* Hover effect */
+.mole:hover {
+  transform: scale(1.1);
+  background-color: #6d4c41;
+}
+
+/* Active mole (for future JS) */
+.active {
+  background-color: #4caf50 !important; /* Green for active mole */
+}
+
+/* Restart button */
+#restartButton {
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#restartButton:hover {
+  background-color: greenyellow;
+}
+#restartButton:focus {
+  outline: none;
+}
